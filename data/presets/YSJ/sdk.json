@@ -1,35 +1,35 @@
 [
     {
         "typ": "base",
+        "target_name": "BLidUp_L_ty_min",
         "ctrl": "FCtrlBLidUp_L",
         "attr": "ty",
         "default_value": 0.0,
-        "value": -1.1358251571655273,
-        "target_name": "FCtrlBLidUp_L_ty_min"
+        "value": -1.600000023841858
     },
     {
         "typ": "base",
+        "target_name": "BLidUp_R_ty_min",
         "ctrl": "FCtrlBLidUp_R",
         "attr": "ty",
         "default_value": 0.0,
-        "value": -1.1358251571655273,
-        "target_name": "FCtrlBLidUp_R_ty_min"
+        "value": -1.600000023841858
     },
     {
         "typ": "base",
+        "target_name": "BLidDn_L_ty_min",
         "ctrl": "FCtrlBLidDn_L",
         "attr": "ty",
         "default_value": 0.0,
-        "value": -1.0702195167541504,
-        "target_name": "FCtrlBLidDn_L_ty_min"
+        "value": -1.0702195167541504
     },
     {
         "typ": "base",
+        "target_name": "BLidDn_R_ty_min",
         "ctrl": "FCtrlBLidDn_R",
         "attr": "ty",
         "default_value": 0.0,
-        "value": -1.0702195167541504,
-        "target_name": "FCtrlBLidDn_R_ty_min"
+        "value": -1.0702195167541504
     },
     {
         "typ": "base",
@@ -37,7 +37,7 @@
         "attr": "tz",
         "default_value": 0.0,
         "value": 1.5614984035491943,
-        "target_name": "FCtrlALipM_L_tz_max"
+        "target_name": "ALipM_L_tz_max"
     },
     {
         "typ": "base",
@@ -45,7 +45,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 1.0309697389602661,
-        "target_name": "FCtrlALipM_L_ty_max"
+        "target_name": "ALipM_L_ty_max"
     },
     {
         "typ": "base",
@@ -53,7 +53,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": -1.031997799873352,
-        "target_name": "FCtrlALipM_L_ty_min"
+        "target_name": "ALipM_L_ty_min"
     },
     {
         "typ": "base",
@@ -61,7 +61,7 @@
         "attr": "tz",
         "default_value": 0.0,
         "value": 1.5614984035491943,
-        "target_name": "FCtrlALipM_R_tz_max"
+        "target_name": "ALipM_R_tz_max"
     },
     {
         "typ": "base",
@@ -69,7 +69,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 1.0309697389602661,
-        "target_name": "FCtrlALipM_R_ty_max"
+        "target_name": "ALipM_R_ty_max"
     },
     {
         "typ": "base",
@@ -77,7 +77,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": -1.031997799873352,
-        "target_name": "FCtrlALipM_R_ty_min"
+        "target_name": "ALipM_R_ty_min"
     },
     {
         "typ": "base",
@@ -85,7 +85,7 @@
         "attr": "tz",
         "default_value": 0.0,
         "value": -1.273545742034912,
-        "target_name": "FCtrlALipM_L_tz_min"
+        "target_name": "ALipM_L_tz_min"
     },
     {
         "typ": "base",
@@ -93,7 +93,7 @@
         "attr": "tz",
         "default_value": 0.0,
         "value": -1.273545742034912,
-        "target_name": "FCtrlALipM_R_tz_min"
+        "target_name": "ALipM_R_tz_min"
     },
     {
         "typ": "base",
@@ -101,7 +101,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": -1.0,
-        "target_name": "FCtrlBrow_L_ty_min"
+        "target_name": "Brow_L_ty_min"
     },
     {
         "typ": "base",
@@ -109,7 +109,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": -1.0,
-        "target_name": "FCtrlBrow_R_ty_min"
+        "target_name": "Brow_R_ty_min"
     },
     {
         "typ": "base",
@@ -117,7 +117,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 0.800000011920929,
-        "target_name": "FCtrlBrow_L_ty_max"
+        "target_name": "Brow_L_ty_max"
     },
     {
         "typ": "base",
@@ -125,7 +125,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 1.0,
-        "target_name": "FCtrlBrow_R_ty_max"
+        "target_name": "Brow_R_ty_max"
     },
     {
         "typ": "base",
@@ -133,7 +133,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 0.800000011920929,
-        "target_name": "FCtrlCheck_BoneCluster_L_ty_max"
+        "target_name": "Check_BoneCluster_L_ty_max"
     },
     {
         "typ": "base",
@@ -141,7 +141,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 0.800000011920929,
-        "target_name": "FCtrlCheck_BoneCluster_R_ty_max"
+        "target_name": "Check_BoneCluster_R_ty_max"
     },
     {
         "typ": "base",
@@ -149,7 +149,7 @@
         "attr": "ry",
         "default_value": 0.0,
         "value": -20.0,
-        "target_name": "FCtrlLip_M_ry_min"
+        "target_name": "Lip_M_ry_min"
     },
     {
         "typ": "base",
@@ -157,15 +157,7 @@
         "attr": "ry",
         "default_value": 0.0,
         "value": 20.0,
-        "target_name": "FCtrlLip_M_ry_max"
-    },
-    {
-        "typ": "base",
-        "ctrl": "FCtrlLip_M",
-        "attr": "ry",
-        "default_value": 0.0,
-        "value": 20.0,
-        "target_name": "FCtrlLip_M_real_ry_max"
+        "target_name": "Lip_M_ry_max"
     },
     {
         "typ": "base",
@@ -197,7 +189,7 @@
         "attr": "tz",
         "default_value": 0.0,
         "value": 1.5,
-        "target_name": "FCtrlBLidUp_L_tz_max"
+        "target_name": "BLidUp_L_tz_max"
     },
     {
         "typ": "base",
@@ -437,7 +429,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": -3.0,
-        "target_name": "FCtrlJaw_M_ty_min"
+        "target_name": "Jaw_M_ty_min"
     },
     {
         "typ": "base",
@@ -501,7 +493,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 2.0,
-        "target_name": "FCtrlBLipMUp_L_ty_max"
+        "target_name": "BLipMUp_L_ty_max"
     },
     {
         "typ": "base",
@@ -509,7 +501,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 2.0,
-        "target_name": "FCtrlBLipMUp_R_ty_max"
+        "target_name": "BLipMUp_R_ty_max"
     },
     {
         "typ": "base",
@@ -517,7 +509,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 1.5,
-        "target_name": "FCtrlBLipMDn_L_ty_max"
+        "target_name": "BLipMDn_L_ty_max"
     },
     {
         "typ": "base",
@@ -525,7 +517,7 @@
         "attr": "ty",
         "default_value": 0.0,
         "value": 1.5,
-        "target_name": "FCtrlBLipMDn_R_ty_max"
+        "target_name": "BLipMDn_R_ty_max"
     },
     {
         "typ": "base",
@@ -980,24 +972,8 @@
         "ctrl": "L_Brow_A_ctrl",
         "attr": "rz",
         "default_value": 0.0,
-        "value": -30.0,
-        "target_name": "L_Brow_A_ctrl_real_rz_min"
-    },
-    {
-        "typ": "base",
-        "ctrl": "L_Brow_A_ctrl",
-        "attr": "rz",
-        "default_value": 0.0,
         "value": 30.0,
         "target_name": "L_Brow_A_ctrl_rz_max"
-    },
-    {
-        "typ": "base",
-        "ctrl": "L_Brow_A_ctrl",
-        "attr": "rz",
-        "default_value": 0.0,
-        "value": 30.0,
-        "target_name": "L_Brow_A_ctrl_real_rz_max"
     },
     {
         "typ": "base",
@@ -1013,7 +989,7 @@
         "attr": "tx",
         "default_value": 0.0,
         "value": 2.0,
-        "target_name": "FCtrlCheckCluster_L_tx_max"
+        "target_name": "CheckCluster_L_tx_max"
     },
     {
         "typ": "base",
@@ -1021,15 +997,15 @@
         "attr": "tx",
         "default_value": 0.0,
         "value": 2.0,
-        "target_name": "FCtrlCheckCluster_R_tx_max"
+        "target_name": "CheckCluster_R_tx_max"
     },
     {
         "typ": "comb",
         "target_names": [
-            "FCtrlCheckCluster_L_tx_max",
-            "FCtrlCheckCluster_R_tx_max"
+            "CheckCluster_L_tx_max",
+            "CheckCluster_R_tx_max"
         ],
-        "target_name": "FCtrlCheckCluster_L_tx_max_COMB_FCtrlCheckCluster_R_tx_max"
+        "target_name": "CheckCluster_L_tx_max_COMB_CheckCluster_R_tx_max"
     },
     {
         "typ": "base",
